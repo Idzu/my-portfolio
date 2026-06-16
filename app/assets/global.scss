@@ -1,0 +1,80 @@
+@use 'scss-reset';
+@use './variables';
+
+html,
+body,
+#__nuxt {
+  min-height: 100%;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  font-size: 16px;
+
+  color: var(--color-text);
+
+  background: var(--color-background);
+
+  overflow-x: hidden;
+
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.pixel-border {
+  border: var(--border-width-medium) solid var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+
+.pixel-card {
+  background: var(--color-surface);
+  border: var(--border-width-medium) solid var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+
+.pixel-card:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border-hover);
+}

@@ -1,0 +1,67 @@
+:root {
+  --color-background: #020817;
+  --color-surface: #071425;
+  --color-surface-hover: #0b1a30;
+  --color-surface-elevated: #11203a;
+
+  --color-border: #1f6fb2;
+  --color-border-hover: #44c8ff;
+  --color-border-muted: #31465f;
+
+  --color-primary: #00bfff;
+  --color-primary-light: #5ed8ff;
+  --color-primary-dark: #0088cc;
+
+  --color-text: #f5faff;
+  --color-text-secondary: #c4d8eb;
+  --color-text-muted: #9cb6d6;
+  --color-text-disabled: #607089;
+
+  --color-success: #5edc7a;
+  --color-warning: #ffd166;
+  --color-danger: #ff6b81;
+  --color-info: #5ed8ff;
+
+  --color-tag-background: rgb(0 191 255 / 8%);
+  --color-tag-border: #1f6fb2;
+  --color-tag-text: #5ed8ff;
+
+  --color-button-background: rgb(0 191 255 / 10%);
+  --color-button-hover: rgb(0 191 255 / 15%);
+
+  --shadow-card: inset 0 0 0 2px var(--color-surface), inset 0 0 0 3px var(--color-border);
+
+  --shadow-card-hover:
+    inset 0 0 0 2px var(--color-surface), inset 0 0 0 3px var(--color-border-hover), 0 0 20px rgb(68 200 255 / 12%);
+
+  --shadow-glow-sm: 0 0 8px rgb(68 200 255 / 12%);
+  --shadow-glow-md: 0 0 20px rgb(68 200 255 / 15%);
+  --shadow-glow-lg: 0 0 40px rgb(68 200 255 / 20%);
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --border-width-thin: 1px;
+  --border-width-medium: 2px;
+  --border-width-thick: 3px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+
+  --transition-fast: 120ms ease;
+  --transition-normal: 200ms ease;
+  --transition-slow: 300ms ease;
+
+  --z-dropdown: 100;
+  --z-modal: 200;
+  --z-overlay: 300;
+  --z-toast: 400;
+  --z-tooltip: 500;
+}
